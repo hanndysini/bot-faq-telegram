@@ -24,3 +24,7 @@ Ubah isi `FAQ` di `faq.py`. Setiap pasangan berisi kata kunci dan jawaban.
 ## Catatan
 
 Token jangan pernah diunggah ke repository. File `.env` sudah masuk `.gitignore`.
+
+## Demo
+
+Lihat video demo di [LinkedIn](https://lnkd.in/p/g8VHTuc3).
