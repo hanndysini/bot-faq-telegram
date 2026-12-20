@@ -1,0 +1,11 @@
+[0;1;32m●[0m botfaq.service - Bot FAQ Telegram
+     Loaded: loaded (]8;;file://mikrohan-server-22111/etc/systemd/system/botfaq.service/etc/systemd/system/botfaq.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Sun 2026-12-20 07:48:17 UTC; 28ms ago
+   Main PID: 2767 (9)
+      Tasks: 1 (limit: 1107)
+     Memory: 516.0K (peak: 600.0K)
+        CPU: 1ms
+     CGroup: /system.slice/botfaq.service
+             └─[0;38;5;245m2767 /usr/lib/systemd/systemd-executor --deserialize 66 --log-level info --log-target journal-or-kmsg[0m
+
+Dec 20 07:48:17 mikrohan-server-22111 systemd[1]: Started botfaq.service - Bot FAQ Telegram.

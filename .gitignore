@@ -1,0 +1,7 @@
+.env
+venv/
+__pycache__/
+*.pyc
+log_pertanyaan.csv
+bot.py
+bot.py.save
